@@ -53,6 +53,10 @@ section{padding:clamp(72px,10vw,128px) 0}
 .nav a{position:relative;padding:6px 0}
 .nav a:hover,.nav a[aria-current="page"]{color:var(--navy)}
 .nav a[aria-current="page"]::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--laranja)}
+/* "Acompanhe sua obra": botão discreto em laranja no fim do menu (área do cliente, GAE Obras) */
+.nav a.nav__obra{padding:7px 14px;border:2px solid var(--laranja);color:var(--navy);font-family:var(--fd);font-weight:600;font-size:13.5px;white-space:nowrap;transition:.2s}
+.nav a.nav__obra:hover{background:var(--laranja);color:var(--navy-escuro)}
+@media(max-width:1180px) and (min-width:961px){.nav{gap:20px}.header .wrap{gap:16px}.header__logo img{height:32px}}
 .header__acoes{display:flex;align-items:center;gap:10px}
 .header__acoes .btn{padding:12px 20px;font-size:14px}
 .menu-btn{display:none;background:none;border:0;width:44px;height:44px;color:var(--navy);cursor:pointer}
@@ -65,6 +69,7 @@ section{padding:clamp(72px,10vw,128px) 0}
   .nav a{padding:18px 0;border-bottom:1px solid var(--linha)}
   .nav a[aria-current="page"]::after{display:none}
   .nav a[aria-current="page"]{color:var(--laranja-texto)}
+  .nav a.nav__obra{margin-top:24px;padding:16px 20px;text-align:center;font-size:18px;background:var(--laranja);border:2px solid var(--laranja);color:var(--navy-escuro)}
 }
 @media(max-width:560px){.header__acoes .btn{display:none}.header__logo img{height:32px}}
 
@@ -254,6 +259,8 @@ section{padding:clamp(72px,10vw,128px) 0}
 .footer ul{list-style:none}
 .footer li{margin-bottom:8px}
 .footer a:hover{color:#fff}
+.footer a.footer__obra{color:var(--laranja);font-weight:500}
+.footer a.footer__obra:hover{color:#fff}
 .footer .marca{display:flex;align-items:center;gap:12px;margin-bottom:16px;color:#fff;font-family:var(--fd);font-weight:700;font-size:18px}
 .footer .marca img{height:40px;width:auto;background:#fff;padding:5px;border-radius:4px}
 .footer .social{display:flex;gap:14px;margin-top:18px}
